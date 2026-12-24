@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: Beszel 的 TOS 认证网关、访问审计与 webhook 事件入口；把告警/系统/容器/备份事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: Beszel 的 TOS 认证网关、访问审计与 webhook 事件入口；把告警/系统/容器/备份事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: Beszel 的 TOS 认证网关、访问审计与 webhook 事件入口；把告警/系统/容器/备份事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: Beszel 的 TOS 认证网关、访问审计与 webhook 事件入口；把告警/系统/容器/备份事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Beszel Server Monitor"
+auth = "Awa"
+descript = "Beszel Server Monitor: TOS-authenticated gateway, access audit and webhook event bridge for Beszel. Normalizes alert, system, container and backup events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/beszel-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
