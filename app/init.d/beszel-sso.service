@@ -1,0 +1,22 @@
+[Unit]
+Description=Beszel Server Monitor
+After=network.target
+
+[Service]
+Type=simple
+User=beszel-sso
+Group=beszel-sso
+ExecStart=/usr/local/beszel-sso/bin/beszel-sso
+Environment=DATA_DIR=/usr/local/beszel-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/beszel-sso/data /usr/local/beszel-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
