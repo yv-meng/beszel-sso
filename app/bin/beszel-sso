@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/beszel-sso/bin/gateway_server.py --app beszel-sso --adapter beszel
